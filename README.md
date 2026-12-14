@@ -23,55 +23,6 @@ My current work focuses on AI systems, knowledge retrieval, intelligent software
 - Research & complex systems
 - Open-source development
 
-## Featured Projects
-
-### Second Brain AI
-
-A local-first AI knowledge system designed to turn personal information into an intelligent, searchable knowledge base.
-
-Built around the idea of creating a personal system that can store, understand, retrieve, and reason over knowledge.
-
-**Highlights**
-
-- Local LLM integration with Ollama
-- RAG-inspired knowledge retrieval
-- Hybrid keyword-based retrieval
-- OCR-powered knowledge ingestion
-- AI-assisted note analysis
-- MERN architecture
-- Fallback model strategy
-- Background AI processing
-
-[View Repository](#)
-
-### EarlyBird
-
-An enterprise intelligence platform designed to help organizations identify emerging signals before they become major problems.
-
-EarlyBird focuses on transforming fragmented information into actionable intelligence for decision makers.
-
-**Highlights**
-
-- Enterprise intelligence architecture
-- AI-assisted analysis
-- Structured information pipelines
-- Research-driven product design
-- Full-stack system architecture
-- Designed around proactive decision-making
-
-[View Repository](#)
-
-### GrainGain
-
-A technology-driven platform focused on reducing food waste by connecting surplus resources with people who need them.
-
-**Focus**
-
-- Food redistribution
-- Map API integration
-- Full-stack development
-- Social-impact technology
-
 ## Tech Stack
 
 **Languages**
@@ -155,14 +106,9 @@ I'm particularly interested in areas where software engineering meets intelligen
 
 **Currently Exploring**
 
-- Artificial Intelligence
+- Neural Networks
 - Large Language Models
 - Retrieval-Augmented Generation
-- Knowledge Systems
-- Complex Systems
-- Emergence
-- Intelligent Agents
-- Software Architecture
 - Human-AI Interaction
 
 
