@@ -14,14 +14,7 @@ I build software around a simple idea:
 
 Technology should help people understand, decide, and create better.
 
-My current work focuses on AI systems, knowledge retrieval, intelligent software, and full-stack engineering.
-
-- AI-powered knowledge systems
-- Local LLMs & AI infrastructure
-- RAG & intelligent retrieval
-- Full-stack software engineering
-- Research & complex systems
-- Open-source development
+My current work focuses on AI systems, implementation of neural networks in physics and chemistry, and full-stack engineering.
 
 ## Tech Stack
 
