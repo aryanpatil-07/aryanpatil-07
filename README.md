@@ -70,22 +70,6 @@ My current work focuses on AI systems, implementation of neural networks in phys
 
 Active contributor to large-scale open-source ecosystems, focusing on developer tooling, documentation infrastructure, and runtime reliability.
 
-### Highlighted Ecosystems & Contributions
-
-#### [Docusaurus](https://github.com/facebook/docusaurus)
-> Modern static-site generator and documentation infrastructure by Meta (66k+ ★)
-
-- **Focus**: Developer experience, documentation architecture, and React/TypeScript tooling.
-- **Work**: Contributing to documentation infrastructure, component reliability, and developer tooling workflows.
-- **Tech**: `React` `TypeScript` `Documentation Systems` `MDX`
-
-#### [freeCodeCamp](https://github.com/freeCodeCamp/freeCodeCamp)
-> Open-source codebase and learning platform empowering millions of developers (450k+ ★)
-
-- **Focus**: Interactive curriculum, developer onboarding, and full-stack web platforms.
-- **Work**: Triaging and improving codebase modules, educational pipelines, and developer-facing features.
-- **Tech**: `TypeScript` `Node.js` `React` `Open Education`
-
 ---
 
 **What I Care About in Open Source**
